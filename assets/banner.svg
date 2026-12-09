@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Yahya Amaiche — Software Engineering Student at 1337">
+<style>
+  .glow { animation: pulse 4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+  .scan { animation: scan 6s linear infinite; }
+  @keyframes scan { from { transform: translateY(-40px) } to { transform: translateY(300px) } }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0 } }
+  .float { animation: float 7s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+  .gl1 { animation: g1 3.5s infinite; }
+  .gl2 { animation: g2 3.5s infinite; }
+  @keyframes g1 { 0%,90%,100% { transform: translate(0,0); opacity:0 } 92% { transform: translate(-4px,1px); opacity:.8 } 95% { transform: translate(3px,-1px); opacity:.8 } }
+  @keyframes g2 { 0%,90%,100% { transform: translate(0,0); opacity:0 } 92% { transform: translate(4px,-1px); opacity:.8 } 95% { transform: translate(-3px,1px); opacity:.8 } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0F19"/><stop offset="1" stop-color="#140F2B"/></linearGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+  <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".12"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+  <radialGradient id="orb1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".45"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <radialGradient id="orb2"><stop offset="0" stop-color="#22D3EE" stop-opacity=".35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#22D3EE" stroke-opacity=".06"/></pattern>
+  <clipPath id="clip"><rect width="1000" height="260" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1000" height="260" fill="url(#bg)"/>
+  <rect width="1000" height="260" fill="url(#grid)"/>
+  <circle class="glow" cx="140" cy="40" r="220" fill="url(#orb1)"/>
+  <circle class="glow" cx="880" cy="230" r="240" fill="url(#orb2)" style="animation-delay:2s"/>
+  <rect class="scan" x="0" y="0" width="1000" height="40" fill="url(#scanG)"/>
+  <text class="float" style="animation-delay:0.0s" x="70" y="210" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" fill="#E5E7EB" fill-opacity=".14">fork();</text>
+  <text class="float" style="animation-delay:0.9s" x="640" y="52" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" fill="#E5E7EB" fill-opacity=".14">pthread_mutex_lock(&amp;m);</text>
+  <text class="float" style="animation-delay:1.8s" x="810" y="240" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" fill="#E5E7EB" fill-opacity=".14">write(1, &amp;c, 1);</text>
+  <text class="float" style="animation-delay:2.7s" x="60" y="70" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" fill="#E5E7EB" fill-opacity=".14">int main(void)</text>
+  <text class="float" style="animation-delay:3.6s" x="820" y="120" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" fill="#E5E7EB" fill-opacity=".14">epoll_wait(...)</text>
+  <text class="float" style="animation-delay:4.5s" x="60" y="245" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" fill="#E5E7EB" fill-opacity=".14">malloc(sizeof(t_ray))</text>
+  <text x="500.0" y="128" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="64" font-weight="800" letter-spacing="6" fill="#F472B6" class="gl1">YAHYA AMAICHE</text>
+  <text x="500.0" y="128" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="64" font-weight="800" letter-spacing="6" fill="#22D3EE" class="gl2">YAHYA AMAICHE</text>
+  <text x="500.0" y="128" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="64" font-weight="800" letter-spacing="6" fill="url(#title)">YAHYA AMAICHE</text>
+  <text x="500.0" y="170" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="18" fill="#E5E7EB" fill-opacity=".85">~/1337 <tspan fill="#A78BFA">&#x276F;</tspan> software engineering student <tspan fill="#6B7280">·</tspan> 42 Network<tspan class="blink" fill="#22D3EE"> &#x2588;</tspan></text>
+  <g font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" text-anchor="middle">
+    <rect x="270.0" y="196" width="140" height="28" rx="14" fill="#22D3EE" fill-opacity=".1" stroke="#22D3EE" stroke-opacity=".5"/>
+    <text x="340.0" y="214" fill="#22D3EE">C / C++</text>
+    <rect x="430.0" y="196" width="140" height="28" rx="14" fill="#A78BFA" fill-opacity=".1" stroke="#A78BFA" stroke-opacity=".5"/>
+    <text x="500.0" y="214" fill="#A78BFA">Systems</text>
+    <rect x="590.0" y="196" width="140" height="28" rx="14" fill="#F472B6" fill-opacity=".1" stroke="#F472B6" stroke-opacity=".5"/>
+    <text x="660.0" y="214" fill="#F472B6">Networking</text>
+  </g>
+</g>
+<rect x=".75" y=".75" width="998.5" height="258.5" rx="16" fill="none" stroke="url(#title)" stroke-opacity=".6" stroke-width="1.5"/>
+</svg>

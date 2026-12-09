@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="52" viewBox="0 0 210 52" role="img" aria-label="Email">
+<rect x=".5" y=".5" width="209" height="51" rx="10" fill="#0B0F19" stroke="#F472B6" stroke-opacity=".45"/>
+<rect x="1" y="1" width="208" height="50" rx="10" fill="#F472B6" fill-opacity=".06"/>
+<g transform="translate(18 14) scale(1.0)" fill="#F472B6"><path d="M2 5h20v14H2zm2 2v.4l8 5.2 8-5.2V7zm0 2.8V17h16V9.8l-8 5.2z"/></g>
+<text x="54" y="31" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#E5E7EB">Email</text>
+<text x="190" y="31" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#F472B6">→</text>
+</svg>
