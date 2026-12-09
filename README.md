@@ -1,84 +1,62 @@
-<div align="center">
-
-# Hi, I'm Yahya Amaiche 👋
-
-### Software Engineering Student @ [1337 School](https://1337.ma) — 42 Network
-
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Makefile-427819?style=for-the-badge&logo=gnu&logoColor=white" />
+<p align="center">
+  <img src="assets/banner.svg" alt="Yahya Amaiche — Software Engineering Student at 1337" width="100%">
 </p>
 
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-- 🎓 Student at **1337 (UM6P)**, part of the global **42 Network** — peer-to-peer, project-based learning
-- ⚙️ Focused on **low-level programming**: memory management, processes, threads, networking and graphics
-- 🧠 Strong foundations in **C** and **C++**, Unix system calls, and writing clean, Norm-compliant code
-- 🌱 Currently working on **Webserv** — an HTTP/1.1 server written from scratch in C++
-- 🤝 Open to collaborations, internships and learning opportunities
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 🌐 [**webserve**](https://github.com/yaamaich/webserve) | HTTP/1.1 web server built from scratch — non-blocking I/O, config parsing, CGI | C++98 · Sockets |
-| 🎮 [**cub3D**](https://github.com/yaamaich/yaamaich/tree/main/cub3d) | Wolfenstein-style 3D engine using raycasting, textured walls and map parsing | C · MiniLibX |
-| 🐚 [**minishell**](https://github.com/yaamaich/yaamaich/tree/main/minishell) | A Bash-like shell: pipes, redirections, env variables, signals and built-ins | C · Unix |
-| 🍝 [**Philosophers**](https://github.com/yaamaich/yaamaich/tree/main/Philosophers) | The dining philosophers problem — threads, mutexes and deadlock avoidance | C · pthreads |
-| ➕ [**C++ Modules**](https://github.com/yaamaich/yaamaich/tree/main/cpp) | OOP in C++: classes, operator overloading, inheritance, polymorphism | C++98 |
-
-<details>
-<summary><b>📚 Full 42 Cursus Path</b></summary>
-
-<br>
-
-| Circle | Projects |
-|---|---|
-| 0 | [libft](https://github.com/yaamaich/yaamaich/tree/main/42-cursus/circle-one/libft) — my own C standard library |
-| 1 | [ft_printf](https://github.com/yaamaich/yaamaich/tree/main/42-cursus/circle-two/printf) · [get_next_line](https://github.com/yaamaich/yaamaich/tree/main/42-cursus/circle-two/get_next_line) |
-| 2 | [push_swap](https://github.com/yaamaich/yaamaich/tree/main/42-cursus/circle-three/push_swap) · [so_long](https://github.com/yaamaich/yaamaich/tree/main/42-cursus/circle-three/so_long) · [minitalk](https://github.com/yaamaich/yaamaich/tree/main/42-cursus/circle-three/minitalk) |
-| 3 | [minishell](https://github.com/yaamaich/yaamaich/tree/main/minishell) · [Philosophers](https://github.com/yaamaich/yaamaich/tree/main/Philosophers) |
-| 4 | [cub3D](https://github.com/yaamaich/yaamaich/tree/main/cub3d) · [C++ Modules 00–04](https://github.com/yaamaich/yaamaich/tree/main/cpp) |
-| 5 | [webserv](https://github.com/yaamaich/webserve) *(in progress)* |
-
-Also includes the [1337 Piscine](https://github.com/yaamaich/yaamaich/tree/main/1337-pool) exercises and [exam practice](https://github.com/yaamaich/yaamaich/tree/main/Exams).
-
-</details>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yaamaich&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaamaich&layout=compact&hide_border=true&theme=tokyonight" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yaamaich&hide_border=true&theme=tokyonight" />
-</div>
-
----
-
-## 📫 Get in Touch
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=720&height=50&lines=Building+things+from+scratch+in+C+%26+C%2B%2B;Shell+%E2%80%A2+3D+Raycaster+%E2%80%A2+HTTP+Server;Currently+building+webserv+%F0%9F%9A%80" alt="Typing intro" />
+  </a>
+</p>
 
 <p align="center">
-  <a href="https://github.com/yaamaich"><img src="https://img.shields.io/badge/GitHub-yaamaich-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://profile.intra.42.fr/users/yaamaich"><img src="https://img.shields.io/badge/42_Intra-yaamaich-000000?style=for-the-badge&logo=42&logoColor=white" /></a>
-  <!-- Add your LinkedIn: replace YOUR-LINKEDIN below and uncomment
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://profile.intra.42.fr/users/yaamaich"><img src="assets/link-42.svg" alt="42 Intra" width="190"></a>
+  <a href="https://github.com/yaamaich?tab=repositories"><img src="assets/link-github.svg" alt="Repositories" width="190"></a>
+  <!-- To show LinkedIn / Email: put your link in, then delete this line and the one after the buttons
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="190"></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="assets/link-email.svg" alt="Email" width="190"></a>
   -->
 </p>
 
-<div align="center">
-  <i>"Talk is cheap. Show me the code." — Linus Torvalds</i>
-</div>
+### `> whoami_`
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="whoami: Yahya Amaiche, software engineering student at 1337 (42 Network). Building low-level software in C and C++ from scratch; into Unix internals; shipped a shell, a raycasting 3D engine and an HTTP server. Currently building webserv." width="100%">
+</p>
+
+### `> ./featured_projects_`
+
+<p align="center">
+  <a href="https://github.com/yaamaich/webserve"><img src="assets/project-webserv.svg" alt="webserv" width="49%"></a>
+  <a href="https://github.com/yaamaich/cube3d"><img src="assets/project-cub3d.svg" alt="cub3D" width="49%"></a>
+  <a href="https://github.com/yaamaich/yaamaich/tree/main/minishell"><img src="assets/project-minishell.svg" alt="minishell" width="49%"></a>
+  <a href="https://github.com/yaamaich/yaamaich/tree/main/Philosophers"><img src="assets/project-philo.svg" alt="philosophers" width="49%"></a>
+</p>
+
+### `> git log --graph_`
+
+<p align="center">
+  <a href="https://github.com/yaamaich/yaamaich/tree/main/42-cursus"><img src="assets/journey.svg" alt="My 42 journey: Piscine → libft → printf, get_next_line → push_swap, so_long, minitalk → minishell, philosophers → cub3D, CPP modules → webserv (in progress)" width="100%"></a>
+</p>
+
+### `> ls ~/skills_`
+
+<p align="center">
+  <img src="assets/stack.svg" alt="Tech stack: C, C++98, Python, Bash, Makefile · Unix/POSIX, processes and signals, pthreads, sockets, I/O multiplexing · MiniLibX, raycasting · Git, GitHub, GDB, Valgrind, VS Code, Linux" width="100%">
+</p>
+
+### `> cat stats.log_`
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaamaich&layout=compact&hide_border=true&bg_color=0B0F19&title_color=22D3EE&text_color=E5E7EB&langs_count=6" alt="Top languages" height="170">
+  <img src="https://streak-stats.demolab.com/?user=yaamaich&hide_border=true&background=0B0F19&stroke=1F2A44&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=22D3EE&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280" alt="GitHub streak" height="170">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yaamaich&bg_color=0B0F19&color=A78BFA&line=22D3EE&point=F472B6&area=true&area_color=22D3EE&hide_border=true" alt="Contribution graph" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yaamaich&color=22D3EE&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
+</p>
+
+<p align="center"><sub><code>while (alive) { learn(); build(); push(); }</code></sub></p>
