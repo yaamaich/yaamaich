@@ -51,8 +51,4 @@
   <img src="https://streak-stats.demolab.com/?user=yaamaich&hide_border=true&background=0B0F19&stroke=1F2A44&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=22D3EE&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280" alt="GitHub streak" height="170">
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yaamaich&color=22D3EE&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
-</p>
-
 <p align="center"><sub><code>while (alive) { learn(); build(); push(); }</code></sub></p>
