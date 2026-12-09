@@ -52,10 +52,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yaamaich&bg_color=0B0F19&color=A78BFA&line=22D3EE&point=F472B6&area=true&area_color=22D3EE&hide_border=true" alt="Contribution graph" width="100%">
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=yaamaich&color=22D3EE&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
