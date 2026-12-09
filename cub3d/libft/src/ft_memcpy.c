@@ -6,11 +6,11 @@
 /*   By: yaamaich <yaamaich@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/24 12:44:56 by yaamaich          #+#    #+#             */
-/*   Updated: 2024/11/17 04:23:39 by yaamaich         ###   ########.fr       */
+/*   Updated: 2026/12/09 22:39:27 by yaamaich         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../include/libft.h"
 
 void	*ft_memcpy(void *to, const void *from, size_t c)
 {

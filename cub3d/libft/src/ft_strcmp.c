@@ -6,11 +6,11 @@
 /*   By: yaamaich <yaamaich@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/04/25 12:08:36 by yaamaich          #+#    #+#             */
-/*   Updated: 2025/04/25 12:16:22 by yaamaich         ###   ########.fr       */
+/*   Updated: 2026/12/09 22:39:27 by yaamaich         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../include/libft.h"
 #include <stdio.h>
 
 int ft_strcmp(char *s1, char *s2)

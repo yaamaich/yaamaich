@@ -6,11 +6,11 @@
 /*   By: yaamaich <yaamaich@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/22 22:27:50 by yaamaich          #+#    #+#             */
-/*   Updated: 2025/04/14 20:56:02 by yaamaich         ###   ########.fr       */
+/*   Updated: 2026/12/09 22:39:27 by yaamaich         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../include/libft.h"
 
 int	ft_putnbr_max(long n, int base, char type)
 {

@@ -6,11 +6,11 @@
 /*   By: yaamaich <yaamaich@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/28 02:09:27 by yaamaich          #+#    #+#             */
-/*   Updated: 2025/04/03 23:16:23 by yaamaich         ###   ########.fr       */
+/*   Updated: 2026/12/09 22:39:27 by yaamaich         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../include/libft.h"
 
 void	ft_exit_error(void)
 {

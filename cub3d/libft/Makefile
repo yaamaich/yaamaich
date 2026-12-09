@@ -22,7 +22,7 @@ $(NAME): obj $(OBJ)
 
 all: $(NAME)
 
-obj/%.o: src/%.c src/libft.h obj
+obj/%.o: src/%.c include/libft.h obj
 	$(CC) $(CFLAGS) -c $< -o $@
 
 obj:
